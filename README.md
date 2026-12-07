@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero.png" alt="Grok Bot Kanban and Logs, from the Grok Bot for Software Developers talk" width="1280" />
+</p>
+
 # Grok Bot Kanban and logs setup
 
 Kanban plus logs and memory setup that Ian Adera uses with his Grok Bot crew. Shared from the talk "Grok Bot for Software Developers" (Fri 4 Dec 2026).
