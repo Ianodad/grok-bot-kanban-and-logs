@@ -22,3 +22,5 @@ Copy these files into your own Grok Bot as instructions, fill in every placehold
 Live IDs, private links, and internal project names from the original setup were replaced with placeholders before this was published.
 
 Ian Adera
+
+Grok Bot logo from [Lobe Icons](https://lobehub.com/icons/grokbot) (MIT). Default agent avatars rendered with [grok-bot-avatar-engine](https://github.com/RongleCat/grok-bot-avatar-engine) (MIT).
